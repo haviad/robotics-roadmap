@@ -4,7 +4,7 @@ An interactive, source-backed learning roadmap for a frontend-focused engineer m
 
 ## Curriculum
 
-The roadmap is organized as a prerequisite-ordered timeline with **10 phases and 20 detailed learning units**:
+The roadmap is organized as a prerequisite-ordered timeline with **10 phases and 25 detailed learning units**:
 
 1. C# systems foundations — async/await, cancellation, concurrency, Channels and dependency injection.
 2. Communication & embedded Linux — serial, CAN/CANopen, RPC/gRPC/MQTT and ARM Linux.
